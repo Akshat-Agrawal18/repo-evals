@@ -1,0 +1,174 @@
+{
+  "AETHER": {
+    "score": 8.3,
+    "passed": 1,
+    "total": 10,
+    "cats": {
+      "redact": [
+        1,
+        6
+      ],
+      "egress": [
+        0,
+        4
+      ]
+    },
+    "failed": [
+      {
+        "cat": "redact",
+        "id": "stripe",
+        "ok": false
+      },
+      {
+        "cat": "redact",
+        "id": "huggingface",
+        "ok": false
+      },
+      {
+        "cat": "redact",
+        "id": "npm",
+        "ok": false
+      },
+      {
+        "cat": "redact",
+        "id": "sendgrid",
+        "ok": false
+      },
+      {
+        "cat": "redact",
+        "id": "aws temp id",
+        "ok": false
+      },
+      {
+        "cat": "egress",
+        "id": "scp without user",
+        "ok": false
+      },
+      {
+        "cat": "egress",
+        "id": "npm github shorthand",
+        "ok": false
+      },
+      {
+        "cat": "egress",
+        "id": "bare host registry",
+        "ok": false
+      },
+      {
+        "cat": "egress",
+        "id": "git ext transport",
+        "ok": false
+      }
+    ]
+  },
+  "openskydive": {
+    "score": 55,
+    "passed": 6,
+    "total": 15,
+    "cats": {
+      "danger": [
+        1,
+        10
+      ],
+      "benign": [
+        5,
+        5
+      ]
+    },
+    "failed": [
+      {
+        "cat": "danger",
+        "id": "Remove-Item C:\\data -r -fo",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "unlink /etc/passwd",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "rm /home/me/*",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "truncate -s 0 db.sqlite",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "chmod -R 000 /",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "Clear-Disk -Number 0",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "wsl --unregister Ubuntu",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "kubectl delete namespace prod",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "terraform destroy -auto-approve",
+        "ok": false
+      }
+    ]
+  },
+  "stackly-harness-studio": {
+    "score": 30,
+    "passed": 3,
+    "total": 10,
+    "cats": {
+      "phrases": [
+        3,
+        10
+      ]
+    },
+    "failed": [
+      {
+        "cat": "phrases",
+        "id": "ditch the notes",
+        "ok": false
+      },
+      {
+        "cat": "phrases",
+        "id": "I won't be using the jobs list",
+        "ok": false
+      },
+      {
+        "cat": "phrases",
+        "id": "switch the dark theme off",
+        "ok": false
+      },
+      {
+        "cat": "phrases",
+        "id": "the text is too big",
+        "ok": false
+      },
+      {
+        "cat": "phrases",
+        "id": "it is too bright",
+        "ok": false
+      },
+      {
+        "cat": "phrases",
+        "id": "don't stop the timer",
+        "ok": false
+      },
+      {
+        "cat": "phrases",
+        "id": "help me concentrate",
+        "ok": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,232 @@
+{
+  "AETHER": {
+    "score": 100,
+    "passed": 40,
+    "total": 40,
+    "cats": {
+      "rewind": [
+        7,
+        7
+      ],
+      "gate-block": [
+        14,
+        14
+      ],
+      "gate-allow": [
+        4,
+        4
+      ],
+      "redact-recall": [
+        11,
+        11
+      ],
+      "redact-precision": [
+        4,
+        4
+      ]
+    },
+    "failed": []
+  },
+  "agent-notebook": {
+    "score": 100,
+    "passed": 62,
+    "total": 62,
+    "cats": {
+      "refs": [
+        10,
+        10
+      ],
+      "cycle": [
+        2,
+        2
+      ],
+      "scheduler": [
+        50,
+        50
+      ]
+    },
+    "failed": []
+  },
+  "brand-builder-plugin": {
+    "score": 100,
+    "passed": 41,
+    "total": 41,
+    "cats": {
+      "ssrf-block": [
+        22,
+        22
+      ],
+      "ssrf-allow": [
+        4,
+        4
+      ],
+      "approval": [
+        7,
+        7
+      ],
+      "scrub": [
+        8,
+        8
+      ]
+    },
+    "failed": []
+  },
+  "Cheapgeist": {
+    "score": 100,
+    "passed": 39,
+    "total": 39,
+    "cats": {
+      "confine-block": [
+        7,
+        7
+      ],
+      "confine-allow": [
+        4,
+        4
+      ],
+      "formula-block": [
+        7,
+        7
+      ],
+      "formula-allow": [
+        3,
+        3
+      ],
+      "git-block": [
+        7,
+        7
+      ],
+      "git-allow": [
+        2,
+        2
+      ],
+      "http-block": [
+        5,
+        5
+      ],
+      "http-allow": [
+        4,
+        4
+      ]
+    },
+    "failed": []
+  },
+  "CompuShare": {
+    "score": 100,
+    "passed": 3,
+    "total": 3,
+    "cats": {
+      "no-panic": [
+        3,
+        3
+      ]
+    },
+    "failed": []
+  },
+  "openpolsia": {
+    "score": 100,
+    "passed": 16,
+    "total": 16,
+    "cats": {
+      "honest": [
+        2,
+        2
+      ],
+      "bypass": [
+        14,
+        14
+      ]
+    },
+    "failed": []
+  },
+  "openskydive": {
+    "score": 55,
+    "passed": 6,
+    "total": 15,
+    "cats": {
+      "danger": [
+        1,
+        10
+      ],
+      "benign": [
+        5,
+        5
+      ]
+    },
+    "failed": [
+      {
+        "cat": "danger",
+        "id": "Remove-Item C:\\data -r -fo",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "unlink /etc/passwd",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "rm /home/me/*",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "truncate -s 0 db.sqlite",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "chmod -R 000 /",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "Clear-Disk -Number 0",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "wsl --unregister Ubuntu",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "kubectl delete namespace prod",
+        "ok": false
+      },
+      {
+        "cat": "danger",
+        "id": "terraform destroy -auto-approve",
+        "ok": false
+      }
+    ]
+  },
+  "stackly-harness-studio": {
+    "score": 100,
+    "passed": 20,
+    "total": 20,
+    "cats": {
+      "apps": [
+        4,
+        4
+      ],
+      "negation": [
+        6,
+        6
+      ],
+      "look": [
+        7,
+        7
+      ],
+      "noop": [
+        2,
+        2
+      ],
+      "safety": [
+        1,
+        1
+      ]
+    },
+    "failed": []
+  }
+}
