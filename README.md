@@ -15,6 +15,8 @@ SET=holdout node run.mjs     # unseen cases   -> results-holdout.json
 
 `REPOS=<dir>` points elsewhere. Needs Node 22.18+, Cargo, and for AETHER `npm install && npm run build`.
 
+"After fixes" scores need each project on its `evals-fixes` branch, or with that pull request merged.
+
 ## How a score is calculated
 
 Every case is a yes/no assertion (a thrown error counts as no).
